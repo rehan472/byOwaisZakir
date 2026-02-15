@@ -111,46 +111,46 @@ import React from "react"
 //   );
 // }
 
-// function StudentForm(){
-//    const {
-//     register,
-//     handleSubmit,
-//     watch,
-//     formState: { errors },
-//   } = useForm()
-//  function registerform(data) {
+function StudentForm(){
+   const {
+    register,
+    handleSubmit,
+    watch,
+    formState: { errors },
+  } = useForm()
+ function registerform(data) {
   
-//  }
-//   return(
-//     <div><br />
-//     <form onSubmit={handleSubmit(registerform)}>
+ }
+  return(
+    <div><br />
+    <form onSubmit={handleSubmit(registerform)}>
 
-//       <h1>Login Form</h1><br />
-//       <div>
-//         <label value="">Enter Your Name</label>
-//         <input type="text" placeholder="User Name" className=""
-//          {...register("name"), { required: "Name is Required"}}  /><br /><br />
+      <h1>Login Form</h1><br />
+      <div>
+        <label value="">Enter Your Name</label>
+        <input type="text" placeholder="User Name" className=""
+         {...register("name"), { required: "Name is Required"}}  /><br /><br />
       
-//         {errors.name && <span>{errors.name.message}</span>}
+        {errors.name && <span>{errors.name.message}</span>}
 
-//         <label value="">Enter Your Email</label><br /><br />
-//         <input type="email"  placeholder="Your Email" className=""
-//          {...register("email"), { required: "Email is Required"}} /><br /><br />
+        <label value="">Enter Your Email</label><br /><br />
+        <input type="email"  placeholder="Your Email" className=""
+         {...register("email"), { required: "Email is Required"}} /><br /><br />
        
-//         {errors.email && <span>{errors.email.message}</span>}
-//         <label>Enter Your Password</label><br /><br /> 
-//         <input type="password" placeholder="Your Password" className=""
-//         {...register("password"), { required: "Password is Required"}}  />
+        {errors.email && <span>{errors.email.message}</span>}
+        <label>Enter Your Password</label><br /><br /> 
+        <input type="password" placeholder="Your Password" className=""
+        {...register("password"), { required: "Password is Required"}}  />
         
-//        {errors.password && <span>{errors.password.message}</span>}
-//         <div><br />
-//           <button className=" "  type="Submit">Submit</button>
-//         </div>
-//       </div>
-//     </form>
-//     </div>
-//   )
-// }
+       {errors.password && <span>{errors.password.message}</span>}
+        <div><br />
+          <button className=" "  type="Submit">Submit</button>
+        </div>
+      </div>
+    </form>
+    </div>
+  )
+}
 
 
 
